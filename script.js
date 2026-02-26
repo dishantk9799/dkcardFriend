@@ -36,6 +36,17 @@ users.forEach((item) => {
 
 main.innerHTML = data;
 
+let text=document.querySelectorAll('h2');
+
+text.forEach((t)=>{
+    main.addEventListener("mousemove", function () {
+    let r = Math.floor(Math.random() * 256);
+    let g = Math.floor(Math.random() * 256);
+    let b = Math.floor(Math.random() * 256);
+    t.style.color = `rgb(${r}, ${g}, ${b})`;
+});
+})
+
 let cards = document.querySelectorAll('.card');
 
 cards.forEach((item) => {
