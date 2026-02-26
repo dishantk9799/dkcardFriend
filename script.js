@@ -22,7 +22,7 @@ let users = [
 ];
 
 let main = document.querySelector('main');
-let cards = document.querySelectorAll('.card');
+
 let data = '';
 
 users.forEach((item) => {
@@ -33,8 +33,10 @@ users.forEach((item) => {
             <button class="btn">Add Friend</button>
         </div>`
 })
+
 main.innerHTML = data;
 
+let cards = document.querySelectorAll('.card');
 
 cards.forEach((item) => {
     item.childNodes[7].addEventListener('click', function () {
